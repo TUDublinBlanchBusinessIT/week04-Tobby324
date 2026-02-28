@@ -1,0 +1,10 @@
+drop database if exists customers;
+create database customers;
+use customers;
+
+create table customer (
+    id int auto_increment,
+    firstname varchar(30),
+    surname varchar(30),
+    primary key(id)
+);
